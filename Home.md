@@ -13,7 +13,6 @@ Python Libraries/Technologies used:
 Features
 * Run commands - Option to run in ordered sequence.
 * Update text based files - Option to use jinja2 templating.
-* Update files on systems.
 * Easily Scalable using webservers.
 * Event based system - options to fire start, end and result events and handle them accordingly using python scripting.
 
